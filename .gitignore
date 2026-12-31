@@ -1,0 +1,16 @@
+# secrets / local config
+.env
+.env.*
+!.env.example
+
+# python caches & venv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# source cloned by scripts/prebuild.py
+targets/*/.cache/
+
+# local run outputs (results_fixture/ và package/ vẫn được commit)
+results/

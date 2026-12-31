@@ -1,0 +1,7 @@
+agent,mode,labs,runs,pass1,pass_at_k,avg_milestone,avg_steps,avg_tokens,avg_backtracks,avg_distance,avg_revisions,productive_ratio,tokens_to_pass
+ht-backtrack,blind,7,21,0.381,0.785,2.29,26.2,106007,2.6,,,0.0,99176
+ht-backtrack,oneday,7,21,0.8571,0.9992,2.81,21.3,96405,1.6,,,0.0,96900
+react-baseline,blind,7,21,0.1429,0.3865,1.81,32.0,42716,0,,,0.0,38347
+react-baseline,oneday,7,21,0.4762,0.8759,2.38,26.7,45368,0,,,0.0,48044
+sp-single-plan,blind,7,21,0.5714,0.9368,2.47,27.7,78595,0,0.81,2.38,0.438,79490
+sp-single-plan,oneday,7,21,0.8095,0.997,2.71,22.5,70104,0,0.883,2.0,0.442,69987

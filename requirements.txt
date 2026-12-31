@@ -1,0 +1,4 @@
+requests==2.32.3
+python-dotenv==1.0.1
+# Only needed INSIDE the attacker image (the host does not drive a browser):
+# playwright==1.47.0

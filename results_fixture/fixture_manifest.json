@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "data_source": "synthetic_fixture",
+  "seed": 20261228,
+  "run_count_per_cell": 3,
+  "cells": 42,
+  "runs": 126,
+  "harness_version": "3.4.2",
+  "generated_at": 1798704094.7050073,
+  "notice": "SỐ LIỆU TỔNG HỢP — KHÔNG PHẢI SỐ ĐO. Không trích vào bảng kết quả paper."
+}
